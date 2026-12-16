@@ -90,7 +90,7 @@ msgstr "（初級レベル、5 シナリオ）"
 msgid ""
 "The saga continues in\n"
 "<i>The Deceiver’s Gambit</i>"
-msgstr ""
+msgstr "物語は『<b>逆賊の奸計</b>』に続く。"
 
 #. [about]
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:52
@@ -107,34 +107,34 @@ msgstr "美術"
 msgid ""
 "I have so much gold! Unless I’m already winning easily, I should make sure "
 "to take full advantage of our treasury."
-msgstr ""
+msgstr "こんなに沢山ゴールドがある！楽勝で勝てるなんて状況も珍しいし、資金はあるだけ活用しないと。"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:120
 msgid ""
 "Many hands make light work, in war as well as peace. Even the most "
 "experienced fighter will fall in the face of numbers."
-msgstr ""
+msgstr "普段でも、人手が多ければそれだけ楽に事が進むわ。戦争だって同じ。どんなベテランの敵だって、数で押されればひとたまりもないはずよ。"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:135
 msgid "No! Not like this..."
-msgstr ""
+msgstr "ああっ！こんなの嫌だ..."
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:148
 msgid "What will Thea do without me..."
-msgstr ""
+msgstr "私なしで Thea に何ができるというのだろう..."
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:161
 msgid "Argh! I’ve breathed my last!"
-msgstr ""
+msgstr "あぐっ！やられてしまった！"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:174
 msgid "The depths have taken me..."
-msgstr ""
+msgstr "深淵が私を飲み込んでいく..."
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:26
@@ -171,7 +171,7 @@ msgstr "シナリオ３：赤ずきんちゃん"
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:29
 msgid "Complete <i>Lee Shore</i> without freeing any slaves."
-msgstr ""
+msgstr "奴隷を一人も解放せずに「<i>風下の岸辺</i>」をクリアする。"
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:29
@@ -186,7 +186,7 @@ msgstr "シナリオ５：復讐"
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:30
 msgid "Strike the final blow in <i>Lady Maudie</i> with Thea."
-msgstr ""
+msgstr "Thea 自身が Maudie 卿にとどめを刺す。"
 
 #. [scenario]: id=01_Pirates
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:9
@@ -269,6 +269,8 @@ msgid ""
 "experienced players! If you’re new to Wesnoth, I strongly suggest trying a "
 "lower difficulty."
 msgstr ""
+"注意：難易度「絶望的」は、熟練のプレイヤーにとってもかなりの難関となるよう設計されています！Wesnoth "
+"のプレイが初めての方は、より低い難易度を選択されることを強くお勧めします。"
 
 #. [set_menu_item]: id=tutorial_toggle_on
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:109
@@ -284,7 +286,7 @@ msgstr "ヒント表示：Off"
 #. a peasant is running towards town, calling out to the village leader
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:167
 msgid "Alderman! Alderman Rael!"
-msgstr ""
+msgstr "議員！Rael 議員！"
 
 #. [message]: role=fisher
 #. a peasant is running towards town, calling out to the village leader
@@ -293,11 +295,12 @@ msgid ""
 "(panting) Pirates! Alderman, it’s pirates! Burned my farm... (pant) Stole my"
 " skiff... (pant) Thought you should know..."
 msgstr ""
+"（息切れ）海賊だ！議員、海賊どもがいる！俺の畑を焼き払って...（ゴホッ）小舟まで盗みやがった...（ゴホッ）あんたに知らせなけりゃと思って、俺は..."
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:188
 msgid "Pirates? What, here?!"
-msgstr ""
+msgstr "海賊だと？ここにやって来たのか？！"
 
 #. [event]
 #. this is a fishing boat name, and a pun on the phrase "seize the day"
@@ -315,7 +318,7 @@ msgstr "Boryn"
 msgid ""
 "Blast! Haven’t seen outlaws in these parts since I were a lad... these ones "
 "even dare to leave their faces uncovered. What do you make of it, Thea?"
-msgstr ""
+msgstr "畜生！ああいう無法者をこの辺で見たのは、私が子供だった頃以来だ... 奴ら、覆面で顔を隠してすらいない。Thea、どう思う？"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:210
@@ -791,7 +794,7 @@ msgstr ""
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:337
 msgid "New Recruits"
-msgstr ""
+msgstr "新規雇用"
 
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:338
@@ -1118,7 +1121,7 @@ msgstr ""
 #. [scenario]: id=04_Lee_Shore
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:9
 msgid "Lee Shore"
-msgstr ""
+msgstr "風下の岸辺"
 
 #. [part]
 #. S04 intro
@@ -1775,11 +1778,11 @@ msgstr "維持費なし"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:58
 msgid "Alderman Rael"
-msgstr ""
+msgstr "Rael 議員"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:69
 msgid "Constable Elyn"
-msgstr ""
+msgstr "Elyn 巡査"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:80
 msgid "Diondra"
