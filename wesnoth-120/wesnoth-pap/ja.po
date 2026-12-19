@@ -306,7 +306,7 @@ msgstr "海賊だと？ここにやって来たのか？！"
 #. this is a fishing boat name, and a pun on the phrase "seize the day"
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:196
 msgid "Seas the Day"
-msgstr ""
+msgstr "Seas the Day 号"
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:198
@@ -327,6 +327,7 @@ msgid ""
 "come from the other villages — the other aldermen won’t stand for "
 "troublemakers."
 msgstr ""
+"私も分からないわ、父さん。でも変じゃない？この無法者たちが他の村から来たとは考えにくいし、他の議員たちも問題を起こす連中を放ってはおかないはずよ。"
 
 #. [message]: speaker=Rael
 #. "waxed" can be substituted with any other kind of routine bow maintenance
@@ -334,27 +335,27 @@ msgstr ""
 msgid ""
 "Well, it’s a good thing I’ve been keeping my old war-bow waxed. There’s "
 "nothing for it but to drive them off. Constable Elyn, report!"
-msgstr ""
+msgstr "まあ、我が古い戦弓に油をさしておいたのは正解だったな。奴らを追い払う以外にすべきことはないのだ。Elyn 巡査よ、報告しろ！"
 
 #. [message]: speaker=Elyn
 #. Elyn has just been woken up, and is getting ready to help fight a battle
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:230
 msgid "(yawn) It’s too early for this, Pa..."
-msgstr ""
+msgstr "（あくび）仕事にゃ早すぎるよ、父さん..."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:234
 msgid ""
 "I’ll get to our keep and rally the farmers too; get a posse together. It’ll "
 "take more than the three of us to win this fight."
-msgstr ""
+msgstr "私も主塔に戻って、一緒に戦う農民たちを集めてくるわ。勝つには三人じゃとても足りないもの。"
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:240
 msgid ""
 "Well done for taking the initiative, Thea. Let’s show these pirates what we "
 "stand for. What do you say, lads?"
-msgstr ""
+msgstr "率先しての行動頼もしいぞ、Thea よ。あの海賊どもに我々の本気を見せつけてやろうじゃないか。どうだ、皆？"
 
 #. [message]: role=fisher
 #. [message]: speaker=Lookout
@@ -372,7 +373,7 @@ msgstr ""
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:137
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:475
 msgid "Rah!"
-msgstr ""
+msgstr "オーッ！"
 
 #. [objective]: condition=win
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:253
@@ -389,12 +390,12 @@ msgstr "Thea か Rael か Elyn の死"
 msgid ""
 "(whistles) There’s more of them than I expected. We’re going to be "
 "outnumbered until we have the time and gold to rally a larger force."
-msgstr ""
+msgstr "（口笛を吹いて）思ったより敵の数が多いぞ。時間とゴールドが稼げて大部隊を編成できるようになるまでは、数で劣勢に立たされるだろう。"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:281
 msgid "Fighting from a Disadvantage"
-msgstr ""
+msgstr "不利な状況での戦い"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:282
@@ -412,6 +413,17 @@ msgid ""
 "use the time of day to your advantage. <i><b>Slowly build up your army\n"
 "while whittling down the opponent’s.</b></i>"
 msgstr ""
+"このシナリオでは、敵はあなたより非常に多くの初期ゴールドを持っています。\n"
+"更に悪いことに、あなたが雇用できるのは農民と木こりだけです。\n"
+"彼らは安価ながら戦士としては脆弱で、最小限の訓練しか受けていません。\n"
+"農民と木こりはレベル 0 ユニットのため、支配領域（ZOC）も持っていません。\n"
+"そのため、敵は彼らに周囲を妨げられることなく自由に移動できます。\n"
+"\n"
+"幸いにも、あなたは（おそらく）AI よりもはるかに賢いです。\n"
+"そしてこのシナリオには余裕のあるターン制限が設けられています。\n"
+"最初から全軍を犠牲にせず、賢く戦いましょう。\n"
+"村を制圧してゴールドを獲得し、時刻サイクルを上手く活用しましょう。\n"
+"<i><b>敵の戦力を徐々に削りつつ、あなたの軍勢を着実に強化していきましょう。</b></i>"
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:297
@@ -419,11 +431,13 @@ msgid ""
 "We’ll need more experienced fighters, too. You’ve done your best to train me"
 " and Thea, Pa, but most of the farmers are just that... farmers."
 msgstr ""
+"経験豊富な戦士がもっと必要だ。父さんは俺と Thea に訓練をつけようってベストを尽くしてくれたけど、それでもほとんどの農民は結局... "
+"農民なんだから。"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:300
 msgid "Experience Per Kill"
-msgstr ""
+msgstr "キル毎の経験値"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:301
@@ -436,12 +450,19 @@ msgid ""
 "Even if units don’t kill their opponent, they still gain XP just for attacking:\n"
 "0 XP for attacking a level 0 opponent, 1 XP for attacking a level 1 opponent, etc."
 msgstr ""
+"農民と木こりは弱いですが、少しの経験値だけでレベルアップすることができます。\n"
+"ユニットは倒した敵のレベル 1 つにつき、8 XP を獲得します。\n"
+"例えば、レベル 2 の敵を倒すと 16 XP を得るわけです。\n"
+"レベル 0 の敵を倒した場合、4 XP を得ます。\n"
+"\n"
+"ユニットが敵を倒せなくても、攻撃しただけで XP は獲得できます。\n"
+"レベル 0 の敵を攻撃すると 0 XP、レベル 1 の敵を攻撃すると 1 XP、という具合です。"
 
 #. [message]: speaker=Elyn
 #. Elyn has just defeated a bandit
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:327
 msgid "Take that! Don’t mess with Rochelm!"
-msgstr ""
+msgstr "これでも食らえ！Rochelm をなめるな！"
 
 #. [message]: speaker=unit
 #. The bandit is dying, and is insulting his killers. "leeches" means that the
@@ -451,33 +472,33 @@ msgstr ""
 msgid ""
 "Pfft. You’re just leeches... All you pearl-folk are. You’ll get... what’s "
 "coming to you..."
-msgstr ""
+msgstr "フン、自分たちじゃ何も稼げないヒルどもめ... 真珠の民は皆そうだ。お前らには... 報いが待ってるぞ..."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:385
 msgid "Well, that sounded ominous."
-msgstr ""
+msgstr "うーん、何か気掛かりね。"
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:391
 msgid "Crier"
-msgstr ""
+msgstr "呼び出し人"
 
 #. [message]: speaker=Crier
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:395
 msgid "Hear ye! Word from Weldyn! I bring a proclamation from King Garard!"
-msgstr ""
+msgstr "聞け！Weldyn からの知らせだ！私は Garard 王による布告を伝えに来た！"
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:399
 msgid "Oh? Fortunate timing. Mayhaps this will explain our bandit attack."
-msgstr ""
+msgstr "おや？何と絶妙なタイミングだ。これで無法者どもの襲撃の理由が分かるかもしれない。"
 
 #. [message]: speaker=Crier
 #. "goodman" is an archaic term of respect, similar to "good sir".
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:404
 msgid "No news of outlaws, goodman. Ahem..."
-msgstr ""
+msgstr "無法者について特にニュースはないぞ、ご同輩。えーと..."
 
 #. [message]: speaker=narrator
 #. a crier is reading from a scroll
@@ -488,6 +509,8 @@ msgid ""
 "wage war against the orcs of the north, being those who have long-threatened"
 " our home."
 msgstr ""
+"共同防衛並びに新天地の開拓のため、Garard II "
+"世陛下は長きに渡って我らが故郷を脅かし続けてきた北方のオーク族と戦うべく、気高き兵士たちからなる軍勢を召集された。"
 
 #. [message]: speaker=narrator
 #. a crier is reading from a scroll
@@ -497,6 +520,8 @@ msgid ""
 "spear, shield, helmet, and knife, and shall report for muster at the "
 "fortress of Halstead within five weeks time."
 msgstr ""
+"十エーカーを超える土地を持つ成年の自由民は、槍、盾、兜、及び短剣を購入する義務があり、五週間以内に Halstead "
+"の要塞で召集に応じなければならない。"
 
 #. [message]: speaker=narrator
 #. a crier is reading from a scroll
@@ -506,37 +531,40 @@ msgid ""
 "\n"
 "— His Majesty Garard II, King of Wesnoth"
 msgstr ""
+"よく聞いて従うように。\n"
+"\n"
+"— Wesnoth 国王 Garard II 世陛下"
 
 #. [message]: speaker=Crier
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:431
 msgid "The message is given. Onwards to the next village."
-msgstr ""
+msgstr "伝言は伝えられた。次の村まで向かわなければ。"
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:440
 msgid "Ten acres... well, that’d be most of us. Blimey. But it is our duty."
-msgstr ""
+msgstr "十エーカー... それだと我々ほぼ全員が対象じゃないか。はあ。だが義務であることに変わりはない。"
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:444
 msgid ""
 "You’re leading the village to war? But you’re our only veteran fighter. What"
 " will we do if the outlaws come back?"
-msgstr ""
+msgstr "村を挙げて戦争に行くってのか？でも父さんは俺たち唯一のベテラン戦士だ。あの無法者どもが戻って来たら、一体どうすればいいんだ？"
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:448
 msgid ""
 "I have faith in you, son. Take good care of your sister. The lads and I will"
 " return before you know it."
-msgstr ""
+msgstr "息子よ、私はお前を信じている。妹の面倒をよく見てやってくれ。私も仲間も、どうせすぐに戻ってくるさ。"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:466
 msgid ""
 "This battle is dragging on... if we can’t finish off these pirates soon, we "
 "won’t have enough spare hands to bring in the harvest."
-msgstr ""
+msgstr "戦いが長引いてるみたい... 海賊たちを早く片付けないと、畑の収穫のための人手が足りなくなってしまうわ。"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:473
@@ -544,7 +572,7 @@ msgid ""
 "Brr, it’s starting to snow and we’re still stuck fighting. Our crops are all"
 " dead! Even if we win this battle, we’ll be sure to starve during the "
 "winter..."
-msgstr ""
+msgstr "ああ、雪が降り始めてる！まだ戦ってるのに！作物も全部枯れちゃった！この戦いに勝ったとしても、冬には飢えて死んでしまうわ..."
 
 #. [scenario]: id=02_Swimming_with_Serpents
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:9
@@ -557,7 +585,7 @@ msgstr "蛇人との遊泳"
 msgid ""
 "But Rael did not return. Autumn turned to winter, winter to spring, and "
 "trouble once again returned to the Peninsula of Pearls."
-msgstr ""
+msgstr "しかし Rael が再び戻ることはありませんでした。秋が冬に変わり、更に春へと変わる中、真珠の半島には再び災いが訪れました。"
 
 #. [side]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:56
