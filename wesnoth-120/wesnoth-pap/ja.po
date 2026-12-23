@@ -286,7 +286,7 @@ msgstr "ヒント表示：Off"
 #. a peasant is running towards town, calling out to the village leader
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:167
 msgid "Alderman! Alderman Rael!"
-msgstr "議員！Rael 議員！"
+msgstr "村長！Rael 村長！"
 
 #. [message]: role=fisher
 #. a peasant is running towards town, calling out to the village leader
@@ -295,7 +295,7 @@ msgid ""
 "(panting) Pirates! Alderman, it’s pirates! Burned my farm... (pant) Stole my"
 " skiff... (pant) Thought you should know..."
 msgstr ""
-"（息切れ）海賊だ！議員、海賊どもがいる！俺の畑を焼き払って...（ゴホッ）小舟まで盗みやがった...（ゴホッ）あんたに知らせなけりゃと思って、俺は..."
+"（息切れ）海賊だ！村長、海賊どもがいる！俺の畑を焼き払って...（ゴホッ）小舟まで盗みやがった...（ゴホッ）あんたに知らせなけりゃと思って、俺は..."
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:188
@@ -327,7 +327,7 @@ msgid ""
 "come from the other villages — the other aldermen won’t stand for "
 "troublemakers."
 msgstr ""
-"私も分からないわ、父さん。でも変じゃない？この無法者たちが他の村から来たとは考えにくいし、他の議員たちも問題を起こす連中を放ってはおかないはずよ。"
+"私も分からないわ、父さん。でも変じゃない？この無法者たちが他の村から来たとは考えにくいし、他の村長たちも問題を起こす連中を放ってはおかないはずよ。"
 
 #. [message]: speaker=Rael
 #. "waxed" can be substituted with any other kind of routine bow maintenance
@@ -1806,7 +1806,7 @@ msgstr "維持費なし"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:58
 msgid "Alderman Rael"
-msgstr "Rael 議員"
+msgstr "Rael 村長"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:69
 msgid "Constable Elyn"
