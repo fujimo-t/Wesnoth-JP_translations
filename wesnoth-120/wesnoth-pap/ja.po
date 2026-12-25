@@ -335,7 +335,7 @@ msgstr ""
 msgid ""
 "Well, it’s a good thing I’ve been keeping my old war-bow waxed. There’s "
 "nothing for it but to drive them off. Constable Elyn, report!"
-msgstr "まあ、我が古い戦弓に油をさしておいたのは正解だったな。奴らを追い払う以外にすべきことはないのだ。Elyn 巡査よ、報告しろ！"
+msgstr "まあ、我が古い戦弓に油をさしておいたのは正解だったな。奴らを追い払う以外にすべきことはないのだ。Elyn 守備長、報告を！"
 
 #. [message]: speaker=Elyn
 #. Elyn has just been woken up, and is getting ready to help fight a battle
@@ -604,12 +604,12 @@ msgstr "見張り"
 msgid ""
 "Constable Elyn, sir! Ship on the horizon! I don’t recognize the trim... and "
 "it has black sails!"
-msgstr ""
+msgstr "Elyn 守備長！水平線に船が見える！あの装飾は見たこともない... それに黒い帆を張っているぞ！"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:108
 msgid "Pirates again? Why has the Crown not dealt with this!"
-msgstr ""
+msgstr "海賊がまた来たっていうの？どうして王室は奴らに対処しないんだか！"
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:112
@@ -618,6 +618,7 @@ msgid ""
 "lords must be too busy to pay any mind to free-holds like us. But maybe the "
 "merfolk—"
 msgstr ""
+"父さんはきっと、俺たちを襲った賊のことを軍に報告したはずだ。領主の連中は忙しすぎて、俺たち自由民のことなんて気にも留めていないんだろう。でも、マーフォークなら—"
 
 #. [message]: speaker=Maudie
 #. Maudie is speaking to adults, not children. "Children" is used in a
@@ -626,17 +627,17 @@ msgstr ""
 msgid ""
 "Hello, children. This is a shakedown. Empty your treasury or we’ll come and "
 "take the pearls ourselves."
-msgstr ""
+msgstr "やあ、幼い者たち。脅迫で済むうちに金庫を明け渡さないと、直接真珠を奪いに行ってしまうよ。"
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:132
 msgid "Pirate filth. Like hell you will. What do you say, lads?"
-msgstr ""
+msgstr "薄汚れた海賊にそんなことはさせるもんか。どう、皆？"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:141
 msgid "Charming. My new allies will make short work of you."
-msgstr ""
+msgstr "魅力的ね。私の新しい友人があっという間にあなたを片付けてしまうでしょうけど。"
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:148
@@ -651,19 +652,19 @@ msgstr "Briloss"
 #. [message]: speaker=leader3
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:165
 msgid "Hisss... We are ready, Missstresss."
-msgstr ""
+msgstr "シュー... 準備はできているぞ、ご婦人。"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:169
 msgid ""
 "Kill their warriors, then shackle the others and march them north. I’ve more"
 " important places to be. Ta ta!"
-msgstr ""
+msgstr "彼らの戦士を殺して、残りの者たちは縛って北へ連行しなさい。私にはもっと重要な用事があるわ。では、後ほど！"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:179
 msgid "Snake monsters! The pirates have brought naga!"
-msgstr ""
+msgstr "蛇の化け物！海賊はナーガを雇ったらしいわ！"
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:183
@@ -671,30 +672,31 @@ msgid ""
 "Curse it all! Thea, rally the farmers and keep yourself safe. I’ve got to "
 "take the old skiff and warn the merfolk that naga are here."
 msgstr ""
+"畜生め！Thea、お前は農民たちを集めるんだ。くれぐれも無事でいるんだぞ。俺は古い小舟で出る。マーフォークたちにナーガがここに来たことを警告しなければ。"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:187
 msgid ""
 "Rally the farmers? What farmers? Most of our fighting-age men are away with "
 "Dad."
-msgstr ""
+msgstr "農民を集めるですって？どんな農民を？戦える年齢の人は皆、父さんと出て行ってしまったわ。"
 
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:195
 msgid "Manpower Shortage"
-msgstr ""
+msgstr "人手不足"
 
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:196
 msgid ""
 "Peasants and Woodsmen cost twice as much to recruit (but not to recall)."
-msgstr ""
+msgstr "農民と木こりは雇用コストが倍になります（召喚コストは変わりません）。"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:200
 msgid ""
 "Besides, the army hasn’t helped us. What makes you think the merfolk will?"
-msgstr ""
+msgstr "それに、軍は私たちを助けてくれなかった。マーフォークがそうしてくれるなんてどうして思えるの？"
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:204
@@ -702,13 +704,14 @@ msgid ""
 "Merfolk are ancient enemies of the naga, and are part of the kingdom just "
 "the same as us. They’ll help us, but I have to get the word out!"
 msgstr ""
+"マーフォークは古くからナーガと敵対しているし、俺たちと同じ王国の一員だ。彼らならきっと助けてくれる。そのためには知らせなければならないんだ！"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:213
 msgid ""
 "First Dad leaves, then my brother... It was nice while it lasted. I guess "
 "it’s up to me now."
-msgstr ""
+msgstr "父が去り、兄まで行ってしまった... 楽しかった日々だった。これからは私が何とかするしかないのでしょうね。"
 
 #. [objective]: condition=win
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:221
@@ -893,7 +896,7 @@ msgstr ""
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:454
 msgid "Constable Thea"
-msgstr ""
+msgstr "Thea 守備長"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:457
@@ -1810,7 +1813,7 @@ msgstr "Rael 村長"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:69
 msgid "Constable Elyn"
-msgstr "Elyn 巡査"
+msgstr "Elyn 守備長"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:80
 msgid "Diondra"
